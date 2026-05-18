@@ -89,6 +89,6 @@ src/main/java/br/com/fiap/checkpoint2/
 
 ## Disciplina
 
-- **Curso:** Análise e Desenvolvimento de Sistemas – FIAP
+- **Curso:** Engenharia de Software – FIAP
 - **Disciplina:** Arquitetura SOA e Web Services
 - **Professor:** Carlos Eduardo Machado de Oliveira
